@@ -261,6 +261,18 @@ body{background-color:#F3E2BF}
 #bzSite .f-cl a:hover{text-decoration:underline}
 #bzSite .f-cl em{color:var(--mu);font-style:normal;margin:0 4px}
 @media(max-width:560px){#bzSite .f-cl li>span:first-child{flex-basis:100%}}
+@media(max-width:600px){
+#bzSite .f-tiers{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#bzSite .f-tier{padding:14px 12px;gap:4px}
+#bzSite .f-tier:last-child:nth-child(odd){grid-column:1/-1}
+#bzSite .f-tier h3.f-kh{gap:6px;margin:0 0 2px}
+#bzSite .f-kn{font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+#bzSite .f-kg{padding:4px 10px 5px;font-size:11px;gap:4px}
+#bzSite .f-kg b{font-size:19px}
+#bzSite .f-tier .f-pr{font-size:21px}
+#bzSite .f-tier p{font-size:12.5px;line-height:1.4;margin:0 0 10px}
+#bzSite .f-tier .bt{min-height:40px;font-size:14px}
+}
 </style>
 </head>
 <body>
